@@ -13,7 +13,7 @@
     "htmlvalidate": "html-validate 'dist/**/*.html'"
   },
   "dependencies": {
-    "@astrojs/starlight": "0.43.1",
+    "@astrojs/starlight": "0.43.2",
     "@pagefind/default-ui": "1.6.0",
     "astro": "7.4.13",
     "mdast-util-directive": "3.2.1",
@@ -33,9 +33,9 @@
     "@playwright/test": "1.65.1",
     "@types/mdast": "4.0.4",
     "axe-core": "4.14.1",
-    "html-validate": "11.22.1",
+    "html-validate": "11.23.0",
     "odiff-bin": "4.5.0",
-    "starlight-links-validator": "0.27.0",
+    "starlight-links-validator": "0.27.1",
     "typescript": "6.0.3"
   }
 }
