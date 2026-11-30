@@ -38,7 +38,7 @@ pnpm = "12.23.0"
 goreleaser = "2.20.3"
 syft = "1.57.2"
 actionlint = "1.7.12"
-zizmor = "1.32.0"
+zizmor = "1.33.1"
 
 [tasks."secret:scan"]
 run = "kingfisher scan . --no-validate --redact"
