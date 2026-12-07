@@ -46,11 +46,11 @@ importers:
         specifier: 4.14.1
         version: 4.14.1(playwright-core@1.65.2)
       '@guidepup/guidepup':
-        specifier: 0.40.0
-        version: 0.40.0(supports-color@10.2.2)
+        specifier: 0.41.0
+        version: 0.41.0(supports-color@10.2.2)
       '@guidepup/playwright':
         specifier: 0.21.0
-        version: 0.21.0(@guidepup/guidepup@0.40.0(supports-color@10.2.2))(@playwright/test@1.65.2)
+        version: 0.21.0(@guidepup/guidepup@0.41.0(supports-color@10.2.2))(@playwright/test@1.65.2)
       '@guidepup/virtual-screen-reader':
         specifier: 0.33.0
         version: 0.33.0
@@ -425,8 +425,9 @@ packages:
   '@expressive-code/plugin-text-markers@0.44.4':
     resolution: {integrity: sha512-cfjqsNh4oYikxFeylXKhZ0BxvrwIIztu+g5JFFObYMO3YTmHwv66DrHCh91wTgTGz0q4+Tj/iTIYkngqCpX0Cg==}
 
-  '@guidepup/guidepup@0.40.0':
-    resolution: {integrity: sha512-Rnrs6FCOa+v9q2jMyXeBTOHNIaMv3lCcE8Uq1HN8JIymbqpx59wct3VRyvhQYIStqW7uhmSjHiFE8ERCV3cc0w==}
+  '@guidepup/guidepup@0.41.0':
+    resolution: {integrity: sha512-rv6R3X2RwygRaF/FmvHWRjNFNClKWSajIKKGAJPryZ4Uh4lzWX2PcUP3FsWQpH/PXcRoFAaArMhnaLAWcO2TEw==}
+    engines: {node: '>=24'}
 
   '@guidepup/playwright@0.21.0':
     resolution: {integrity: sha512-1sXOcSgfTz8pNEfGWcpeihmc6I+jr9CTbBnwypLlFHlHxDA5im3dJk6QJp8GBhh31K/VOtiwZ3/ZZy6hDYxi5w==}
@@ -2757,7 +2758,7 @@ snapshots:
     dependencies:
       '@expressive-code/core': 0.44.4
 
-  '@guidepup/guidepup@0.40.0(supports-color@10.2.2)':
+  '@guidepup/guidepup@0.41.0(supports-color@10.2.2)':
     dependencies:
       dbus-native: 0.15.2
       debug: 4.4.3(supports-color@10.2.2)
@@ -2765,9 +2766,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@guidepup/playwright@0.21.0(@guidepup/guidepup@0.40.0(supports-color@10.2.2))(@playwright/test@1.65.2)':
+  '@guidepup/playwright@0.21.0(@guidepup/guidepup@0.41.0(supports-color@10.2.2))(@playwright/test@1.65.2)':
     dependencies:
-      '@guidepup/guidepup': 0.40.0(supports-color@10.2.2)
+      '@guidepup/guidepup': 0.41.0(supports-color@10.2.2)
       '@playwright/test': 1.65.2
 
   '@guidepup/virtual-screen-reader@0.33.0':
