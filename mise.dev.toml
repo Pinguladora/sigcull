@@ -16,8 +16,8 @@ postinstall = "hk install --mise"
 # locally and the lint:gha CI job uses them too.
 hk = "2.15.0"
 pinact = "5.0.2"                   # pin GitHub Actions to a SHA (hk pre-push)
-oxlint = "1.95.0"                  # JS/TS linter for the website test toolchain
-oxfmt = "0.80.0"                   # JS/TS formatter
+oxlint = "1.96.0"                  # JS/TS linter for the website test toolchain
+oxfmt = "0.81.0"                   # JS/TS formatter
 yamlfmt = "0.21.0"                 # YAML formatter (hk pairs it with yamllint)
 yamllint = "1.38.0"
 "github:mongodb/kingfisher" = "v2.20.0"   # secret scanner (hk + secret:* tasks)
