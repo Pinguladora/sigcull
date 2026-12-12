@@ -67,8 +67,8 @@ importers:
         specifier: 11.27.0
         version: 11.27.0
       odiff-bin:
-        specifier: 4.5.0
-        version: 4.5.0
+        specifier: 4.5.1
+        version: 4.5.1
       starlight-links-validator:
         specifier: 0.27.1
         version: 0.27.1(@astrojs/starlight@0.43.2(astro@7.4.14(@types/node@26.6.11)(yaml@2.9.1))(supports-color@10.2.2)(typescript@6.0.3))(astro@7.4.14(@types/node@26.6.11)(yaml@2.9.1))(supports-color@10.2.2)
@@ -631,38 +631,38 @@ packages:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
 
-  '@odiff/darwin-arm64@4.5.0':
-    resolution: {integrity: sha512-fztpr/73BNwJqua2xSjGaxkZr9xMVDqYFIKFnZS/MAW1MzHg6lN9r0kno2aY9FSIbCyE6c6/0MqbHs/+AkDhXw==}
+  '@odiff/darwin-arm64@4.5.1':
+    resolution: {integrity: sha512-rDd5zMqAMSorOS7AAMWGljdTInW8cowo6+yOmK2AilWNsy2WJtYrCgROfpULX1qXMlM2k9UsKhuaxmp0euOmow==}
     cpu: [arm64]
     os: [darwin]
 
-  '@odiff/darwin-x64@4.5.0':
-    resolution: {integrity: sha512-UXm/Ak+arL5tP8fwUNKR8vuuUGtm9aYOPS2oLzhkoV5/GfK5vY09nusW6Z5c5ka9VYQQyDHRKOUieXTIZKNdxg==}
+  '@odiff/darwin-x64@4.5.1':
+    resolution: {integrity: sha512-L1zisONnppY0k4n8GdNolY5K/MSto1AIxbaqUD6mdFwl/LJHBmrrdH26pz21smzyJEOLkFJbe508RnredbBGkQ==}
     cpu: [x64]
     os: [darwin]
 
-  '@odiff/linux-arm64@4.5.0':
-    resolution: {integrity: sha512-tAuSZSW4H6D6rscqpTtZ68dzK+FxbeSSzJHfJqcAmn9k7WWzXIseNRH6XLgFQE8t3bY1u6DqtOxQbE7nQV3ciw==}
+  '@odiff/linux-arm64@4.5.1':
+    resolution: {integrity: sha512-ZNyFh/BT/UjycHYhFHZFWK8vABlu8qkil4Zqm63kkh3c0UKhhYHezpWL7N9dejZuS4JxfBNKS9cZyK4L1YcBNQ==}
     cpu: [arm64]
     os: [linux]
 
-  '@odiff/linux-riscv64@4.5.0':
-    resolution: {integrity: sha512-LZ42duK8HpPWNTJplqPufQWD9d5ce26imO1DOHWJoq6sGrYaNaihHJNXOX6EV363lmSEeEZNXZr+xOMgOGJoVg==}
+  '@odiff/linux-riscv64@4.5.1':
+    resolution: {integrity: sha512-ymQ9HXJvtpDM8mPoL49pbtM3L3LzXqnRTQ+0ASRRDqk4zXwttzeEi6kPfuEf7o4EDWwzOrG5MWn+6sVY7YYadQ==}
     cpu: [riscv64]
     os: [linux]
 
-  '@odiff/linux-x64@4.5.0':
-    resolution: {integrity: sha512-9Png/tO5M70Btcsv68wvIGk2GXIbc2CAw71rbeSOyUm7acFK/rOOCt5m4aJR4ZPC+bqEpB5RBp0kccNv9/Ji3A==}
+  '@odiff/linux-x64@4.5.1':
+    resolution: {integrity: sha512-rgd3ikpOsk+XblZGL/KOyj08ag8cUL40MSBTTWOQ462j1xvI51PJNKVpOVR6rM+KaSrXqNNuaXGLiPgp3As6BA==}
     cpu: [x64]
     os: [linux]
 
-  '@odiff/win32-arm64@4.5.0':
-    resolution: {integrity: sha512-Icz19TRoJXU6hEHppbEd8p4bGhDkE/aeECC/lnQuMMrUE14Meqmj+8Dwr+9/KWifIqDhgebwtH8wnNwH98x5/A==}
+  '@odiff/win32-arm64@4.5.1':
+    resolution: {integrity: sha512-xnRgXcfqtstqRrUEUTQYkVbpfbuPwy3mvIBcCNTFcXHQUWNv8HzDkZqDiQonz3YUPfthwFQRJ9kkbYmVPnTnhA==}
     cpu: [arm64]
     os: [win32]
 
-  '@odiff/win32-x64@4.5.0':
-    resolution: {integrity: sha512-KSwUwFSmIbLxM+aJPrQggqLhMD+AUJMtsxX531Oiskp1n3z3o2V/6meIBdY6w7ZXb6ZvU/M1WjojPViCqiQFLw==}
+  '@odiff/win32-x64@4.5.1':
+    resolution: {integrity: sha512-NDRqxvEu/hb89giq9wSTCoCvIkV8wjvq1lWnJMeHsYtFWtCxtu/74wWsVTNH8oqqtn0iCPhn6e/+nj32qtFXow==}
     cpu: [x64]
     os: [win32]
 
@@ -1841,8 +1841,8 @@ packages:
     resolution: {integrity: sha512-5vvB5+W7ePv+p3uqxi+RcW1XAzLW0/hxt3/4X4Lc4qHudzOhmBiBwOY6DRob4WnanAEGvNcLjF+KNOufrUoEQw==}
     engines: {node: '>=12.20.0'}
 
-  odiff-bin@4.5.0:
-    resolution: {integrity: sha512-FaXidbI0XDLCjLAet5n5OvRDfr6Fwt/C5SyWPfwgSUvYhCej1rjZjDXb/xdk+N6yTOCeAFaJ5mwTmU4ZthvPaA==}
+  odiff-bin@4.5.1:
+    resolution: {integrity: sha512-ZINvpMKgL3kVq+Q8vrRUfYRtFFLO8mIHJ7GYMEx3V6LNAfxaDssDb7YIpR+rVtZqiziovqt0PR/ku4zEHosVtg==}
     hasBin: true
 
   ofetch@1.5.1:
@@ -3042,25 +3042,25 @@ snapshots:
       '@tybys/wasm-util': 0.10.5
     optional: true
 
-  '@odiff/darwin-arm64@4.5.0':
+  '@odiff/darwin-arm64@4.5.1':
     optional: true
 
-  '@odiff/darwin-x64@4.5.0':
+  '@odiff/darwin-x64@4.5.1':
     optional: true
 
-  '@odiff/linux-arm64@4.5.0':
+  '@odiff/linux-arm64@4.5.1':
     optional: true
 
-  '@odiff/linux-riscv64@4.5.0':
+  '@odiff/linux-riscv64@4.5.1':
     optional: true
 
-  '@odiff/linux-x64@4.5.0':
+  '@odiff/linux-x64@4.5.1':
     optional: true
 
-  '@odiff/win32-arm64@4.5.0':
+  '@odiff/win32-arm64@4.5.1':
     optional: true
 
-  '@odiff/win32-x64@4.5.0':
+  '@odiff/win32-x64@4.5.1':
     optional: true
 
   '@oslojs/encoding@1.1.0': {}
@@ -4392,15 +4392,15 @@ snapshots:
 
   obug@3.0.0: {}
 
-  odiff-bin@4.5.0:
+  odiff-bin@4.5.1:
     optionalDependencies:
-      '@odiff/darwin-arm64': 4.5.0
-      '@odiff/darwin-x64': 4.5.0
-      '@odiff/linux-arm64': 4.5.0
-      '@odiff/linux-riscv64': 4.5.0
-      '@odiff/linux-x64': 4.5.0
-      '@odiff/win32-arm64': 4.5.0
-      '@odiff/win32-x64': 4.5.0
+      '@odiff/darwin-arm64': 4.5.1
+      '@odiff/darwin-x64': 4.5.1
+      '@odiff/linux-arm64': 4.5.1
+      '@odiff/linux-riscv64': 4.5.1
+      '@odiff/linux-x64': 4.5.1
+      '@odiff/win32-arm64': 4.5.1
+      '@odiff/win32-x64': 4.5.1
 
   ofetch@1.5.1:
     dependencies:
