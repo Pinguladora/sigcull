@@ -33,7 +33,7 @@
     "@playwright/test": "1.66.0",
     "@types/mdast": "4.0.4",
     "axe-core": "4.14.1",
-    "html-validate": "11.28.0",
+    "html-validate": "11.29.0",
     "odiff-bin": "4.5.1",
     "starlight-links-validator": "0.27.2",
     "typescript": "6.0.3"
