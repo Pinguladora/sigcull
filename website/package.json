@@ -30,7 +30,7 @@
     "@guidepup/guidepup": "0.41.0",
     "@guidepup/playwright": "0.21.0",
     "@guidepup/virtual-screen-reader": "0.33.0",
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "@types/mdast": "4.0.4",
     "axe-core": "4.14.1",
     "html-validate": "11.29.0",
