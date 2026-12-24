@@ -13,9 +13,9 @@
     "htmlvalidate": "html-validate 'dist/**/*.html'"
   },
   "dependencies": {
-    "@astrojs/starlight": "0.43.3",
+    "@astrojs/starlight": "0.43.4",
     "@pagefind/default-ui": "1.6.0",
-    "astro": "7.5.2",
+    "astro": "7.5.3",
     "mdast-util-directive": "3.2.1",
     "mdast-util-from-markdown": "2.1.0",
     "mdast-util-gfm": "3.1.0",
@@ -27,13 +27,13 @@
   "devDependencies": {
     "@astrojs/check": "0.9.12",
     "@axe-core/playwright": "4.14.1",
-    "@guidepup/guidepup": "0.41.0",
-    "@guidepup/playwright": "0.21.0",
+    "@guidepup/guidepup": "0.41.1",
+    "@guidepup/playwright": "0.22.0",
     "@guidepup/virtual-screen-reader": "0.33.0",
     "@playwright/test": "1.66.1",
     "@types/mdast": "4.0.4",
     "axe-core": "4.14.1",
-    "html-validate": "11.29.0",
+    "html-validate": "11.30.0",
     "odiff-bin": "4.5.1",
     "starlight-links-validator": "0.27.2",
     "typescript": "6.0.3"
