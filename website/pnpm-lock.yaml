@@ -2040,8 +2040,8 @@ packages:
     resolution: {integrity: sha512-eeTfYeNqx5qwVmnVcjreqzKR0tI7o/eTIKSEUjD3Wwje1jnjM0tJSvt4uCgn3HuXbBe7gC58sGhMklF6uCSOpQ==}
     engines: {node: '>=11.0.0'}
 
-  sax@2.0.0:
-    resolution: {integrity: sha512-/uNnF3CshqWeVUk22AKAqN8GSYZL0zUX8dO1IB3GaR+cBHQjCMf41GoQWXX0HIKvUK4AxLhcsY6EYxOVxSzIfg==}
+  sax@2.0.1:
+    resolution: {integrity: sha512-3EGFTcmUfMSr5kv7XkRjsSAGgSza416ZQltLa777RtdT3vQeOO9FIisJzqe/u9dE3/MgFUg9uG5j7T+rHnJrvA==}
     engines: {node: '>=22'}
 
   semver@7.8.6:
@@ -4714,7 +4714,7 @@ snapshots:
 
   sax@1.8.1: {}
 
-  sax@2.0.0: {}
+  sax@2.0.1: {}
 
   semver@7.8.6: {}
 
@@ -5106,7 +5106,7 @@ snapshots:
 
   xml2js@0.6.2:
     dependencies:
-      sax: 2.0.0
+      sax: 2.0.1
       xmlbuilder: 11.0.1
 
   xmlbuilder@11.0.1: {}
