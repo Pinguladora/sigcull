@@ -52,8 +52,8 @@ importers:
         specifier: 0.22.0
         version: 0.22.0(@guidepup/guidepup@0.41.1(supports-color@10.2.2))(@playwright/test@1.66.1)
       '@guidepup/virtual-screen-reader':
-        specifier: 0.33.0
-        version: 0.33.0
+        specifier: 0.35.0
+        version: 0.35.0
       '@playwright/test':
         specifier: 1.66.1
         version: 1.66.1
@@ -445,9 +445,9 @@ packages:
       '@guidepup/guidepup': '>=0.40.0'
       '@playwright/test': '>=1.62.1'
 
-  '@guidepup/virtual-screen-reader@0.33.0':
-    resolution: {integrity: sha512-CXMkIx19oFZ7BS7TcvDibXn6A2RsEs8nVX9IijHW7HQ0qTGHgc2WErkaMi12YPQi1Zypxr36NfRYWgBxUNvMtQ==}
-    engines: {node: '>=20'}
+  '@guidepup/virtual-screen-reader@0.35.0':
+    resolution: {integrity: sha512-katv1jddZkqE79f7aKKUgXQlR4kVbqDa85fUmZip0ggB4KN/58SwXokbrQfUif5dBqr3CwGG1GO6qZZPK89P4w==}
+    engines: {node: '>=24'}
 
   '@html-validate/stylish@6.2.0':
     resolution: {integrity: sha512-KBuDUKbUGGQ2BE5Ld2dYB5vrs7OHga5mm5igrafdK8qySPWV0fhsV8uKfsBb6TYSMtzPrM8/7+EaZ6i15R78bQ==}
@@ -1466,8 +1466,8 @@ packages:
   hastscript@9.0.3:
     resolution: {integrity: sha512-1ALZXSmCGmW3h8AMz4R4+QKSKFi7sNgXLVwmwB8FYVtl1CwQ3WDkSAEY/d5tp1g/vbQgq2s1WlHgfO3jbw1TsA==}
 
-  html-aria@0.5.4:
-    resolution: {integrity: sha512-zofoev0UMCxVEaA3eVGiIO7PVDEkYn+LzHpfQiooM0x4cgEIXA4Er3rDXtCw1KEScfZhKHL3yvozyk6X2S3MaA==}
+  html-aria@0.6.0:
+    resolution: {integrity: sha512-fuOWM1Qioo25xqjoPDT35bb8LIAtwGL66Vx+BzoK6r6iS+bhNbUTQtofHGQjH6i18vu3cjo4vHTaXLZyKlVGWg==}
 
   html-escaper@3.0.3:
     resolution: {integrity: sha512-RuMffC89BOWQoY0WKGpIhn5gX3iI54O6nRA0yC124NYVtzjmFWBIiFd8M0x+ZdX0P9R4lADg1mgP8C7PxGOWuQ==}
@@ -2937,12 +2937,12 @@ snapshots:
       '@guidepup/guidepup': 0.41.1(supports-color@10.2.2)
       '@playwright/test': 1.66.1
 
-  '@guidepup/virtual-screen-reader@0.33.0':
+  '@guidepup/virtual-screen-reader@0.35.0':
     dependencies:
       '@testing-library/dom': 10.4.2
       '@testing-library/user-event': 14.6.15(@testing-library/dom@10.4.2)
       dom-accessibility-api: 0.7.1
-      html-aria: 0.5.4
+      html-aria: 0.6.0
 
   '@html-validate/stylish@6.2.0': {}
 
@@ -3911,7 +3911,7 @@ snapshots:
       property-information: 7.2.0
       space-separated-tokens: 2.0.2
 
-  html-aria@0.5.4: {}
+  html-aria@0.6.0: {}
 
   html-escaper@3.0.3: {}
 
