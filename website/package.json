@@ -29,7 +29,7 @@
     "@axe-core/playwright": "4.14.1",
     "@guidepup/guidepup": "0.41.1",
     "@guidepup/playwright": "0.22.0",
-    "@guidepup/virtual-screen-reader": "0.35.0",
+    "@guidepup/virtual-screen-reader": "0.36.0",
     "@playwright/test": "1.66.1",
     "@types/mdast": "4.0.4",
     "axe-core": "4.14.1",
